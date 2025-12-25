@@ -1,0 +1,5 @@
+creditcard.csv
+.DS_Store
+fraud_model.pkl
+__pycache__/
+.ipynb_checkpoints/
